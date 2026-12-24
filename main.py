@@ -1,6 +1,5 @@
 """The draft that stayed in the notes app instead of being sent."""
 
-
 drafts_never_sent = {
     "hoodie": (
         "hey I know it's been three months but I still keep your hoodie "
